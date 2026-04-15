@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio - Web Developer</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <nav class="top-menu sticky-top">
+      <div
+        class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-3"
+      >
+        <a href="#" class="my-logo">Rubay</a>
+        <div class="d-flex flex-wrap justify-content-center gap-1">
+          <a href="#hero" class="menu-link">Home</a>
+          <a href="#services" class="menu-link">Services</a>
+          <a href="#team" class="menu-link">Team</a>
+          <a href="#pricing" class="menu-link">Pricing</a>
+          <a href="#faq" class="menu-link">FAQ</a>
+          <a href="#contact" class="menu-link">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero-bg">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 text-center text-lg-start">
+            <div class="welcome-badge">Hello, Welcome!</div>
+            <h1 class="main-title">
+              Start your Journey with a <span>Professional</span>
+            </h1>
+            <p class="sub-text">
+              I build clean, fully responsive, and modern websites tailored to
+              your needs. Let's create something amazing together.
+            </p>
+            <a href="#contact" class="primary-button">Let's Talk</a>
+          </div>
+          <div class="col-lg-6 px-4 px-lg-5">
+            <div class="image-box">
+              <img
+                src="rubay.jpeg"
+                alt="Profile"
+                class="my-photo"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-gap bg-light">
+      <div class="container">
+        <h2 class="heading-text">My Services</h2>
+        <p class="small-heading">What I can do for you</p>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="icon-circle">01</div>
+              <h3 class="box-title">Web Design</h3>
+              <p class="text-muted mb-0">
+                Creating minimal and elegant UI designs that provide an
+                excellent user experience across all devices.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="icon-circle">02</div>
+              <h3 class="box-title">Development</h3>
+              <p class="text-muted mb-0">
+                Writing clean, scalable, and maintainable code using modern
+                HTML, CSS, and Bootstrap principles.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="icon-circle">03</div>
+              <h3 class="box-title">Responsive Layout</h3>
+              <p class="text-muted mb-0">
+                Ensuring your website looks perfectly adapted and functions
+                smoothly on mobile, tablet, and desktop.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section-gap bg-white">
+      <div class="container">
+        <h2 class="heading-text">Our Team</h2>
+        <p class="small-heading">The people behind the work</p>
+        <div class="row g-4 text-center justify-content-center">
+          <div class="col-md-4">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80"
+              alt="Team"
+              class="team-photo"
+            />
+            <h3 class="box-title mb-1">John Doe</h3>
+            <p class="text-muted">Lead Developer</p>
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80"
+              alt="Team"
+              class="team-photo"
+            />
+            <h3 class="box-title mb-1">Jane Smith</h3>
+            <p class="text-muted">UI/UX Designer</p>
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80"
+              alt="Team"
+              class="team-photo"
+            />
+            <h3 class="box-title mb-1">Mike Johnson</h3>
+            <p class="text-muted">Project Manager</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-gap bg-light">
+      <div class="container">
+        <h2 class="heading-text">Pricing Packages</h2>
+        <p class="small-heading">
+          Choose the perfect plan for your next project
+        </p>
+        <div class="row g-4 align-items-center mt-2">
+          <div class="col-md-4">
+            <div class="price-box">
+              <h3 class="box-title">Basic Plan</h3>
+              <div class="taka-amount">$300</div>
+              <div class="time-limit">Single Page</div>
+              <ul class="feature-list text-muted">
+                <li>Responsive Design</li>
+                <li>Basic SEO</li>
+                <li>1 Revision</li>
+                <li>Email Support</li>
+              </ul>
+              <a href="#contact" class="border-button w-100">Get Started</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="price-box price-box-special">
+              <h3 class="box-title">Standard Plan</h3>
+              <div class="taka-amount">$600</div>
+              <div class="time-limit">Multi Page</div>
+              <ul class="feature-list text-white-50">
+                <li>5 Pages Website</li>
+                <li>Advanced SEO</li>
+                <li>3 Revisions</li>
+                <li>Priority Support</li>
+              </ul>
+              <a href="#contact" class="border-button w-100 text-center"
+                >Get Started</a
+              >
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="price-box">
+              <h3 class="box-title">Premium Plan</h3>
+              <div class="taka-amount">$1200</div>
+              <div class="time-limit">E-Commerce</div>
+              <ul class="feature-list text-muted">
+                <li>Unlimited Pages</li>
+                <li>Full SEO Setup</li>
+                <li>Unlimited Revisions</li>
+                <li>24/7 Support</li>
+              </ul>
+              <a href="#contact" class="border-button w-100">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section-gap faq-section">
+      <div class="container">
+        <h2 class="heading-text">FAQ</h2>
+        <p class="small-heading">
+          Some common questions clients ask before starting a project
+        </p>
+
+        <div class="faq-list faq-list-simple">
+          <details class="faq-item" open>
+            <summary>Do you make responsive websites?</summary>
+            <p>
+              Yes. Every website is designed to work smoothly on mobile,
+              tablet, and desktop so your visitors get a clean experience on
+              every screen size.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How many days does a project take?</summary>
+            <p>
+              A simple website usually takes around 2 to 3 days. Larger or
+              custom projects may need more time depending on the number of
+              pages and features.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I see your previous work?</summary>
+            <p>
+              Of course. I can share selected previous projects so you can
+              understand my design style, code quality, and overall approach.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you provide support after delivery?</summary>
+            <p>
+              Yes. I provide post-delivery support for fixes, small updates,
+              and guidance so the handover feels smooth and stress-free.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-gap bg-light">
+      <div class="container">
+        <h2 class="heading-text">Contact Us</h2>
+        <p class="small-heading">Send a message and we'll reply shortly</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="service-box">
+              <form action="#" method="POST">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <label for="name" class="input-label">Full Name</label>
+                    <input type="text" class="input-box" id="name" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="input-label">Email Address</label>
+                    <input type="email" class="input-box" id="email" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="input-label">Message</label>
+                    <textarea
+                      class="input-box"
+                      id="message"
+                      rows="5"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="primary-button w-100 mt-2">
+                      Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bottom-footer">
+      <div class="container">
+        <div class="row g-4 mb-5 border-bottom border-secondary pb-5">
+          <div class="col-lg-5">
+            <a href="#" class="footer-logo">Rubay</a>
+            <p class="pe-lg-5 mb-0">
+              I build clean, fully responsive, and modern websites tailored to
+              your needs. Let's create something amazing together.
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-white mb-4">Quick Links</h5>
+            <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+              <li><a href="#hero" class="footer-menu">Home</a></li>
+              <li><a href="#services" class="footer-menu">Services</a></li>
+              <li><a href="#pricing" class="footer-menu">Pricing</a></li>
+              <li><a href="#faq" class="footer-menu">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h5 class="text-white mb-4">Contact</h5>
+            <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+              <li>Location: 123 Tech Avenue, NY 10001</li>
+              <li>Email: hello@rubay.com</li>
+              <li>Call: +1 (555) 123-4567</li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <p class="mb-0">&copy; 2026 Rubay All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
